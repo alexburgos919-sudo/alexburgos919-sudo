@@ -10,6 +10,7 @@ Data Science major (minors in Sports Business and Mathematics) at the University
 
 | Project | What it shows | Tools |
 |---|---|---|
+| [Which NFL Skill Position Is the Most Valuable?](https://github.com/alexburgos919-sudo/nfl-position-value) | QB pay reliably buys production while RB pay doesn't (p = 0.32); the WR value edge exists only on rookie deals | Python, pandas, scikit-learn, bootstrap and permutation tests |
 | [Did NIL Change the Age of NBA Draft Picks?](https://github.com/alexburgos919-sudo/nba-draft-age-nil) | NIL had no effect on first round draft age, but second round picks got about 0.37 years older (p = 0.05) | R, ggplot2, dplyr, regression |
 
 ## Contact
